@@ -1,0 +1,8 @@
+runs/
+__pycache__/
+*.pyc
+.venv/
+*.pt
+*.pth
+.DS_Store
+wandb/

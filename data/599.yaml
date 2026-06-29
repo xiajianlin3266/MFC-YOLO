@@ -1,0 +1,8 @@
+# 599 dataset — 4 classes, 2048x2048
+nc: 4
+names: ['defect0', 'defect1', 'defect2', 'defect3']
+path: data/599
+
+train: train
+val: test
+test: test

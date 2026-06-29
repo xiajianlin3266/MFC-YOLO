@@ -1,0 +1,7 @@
+nc: 9 # number of classes
+names: ['scratch', 'scratch', 'scratch', 'scratch', 'scratch', 'scratch', 'scratch', 'scratch', 'scratch', ]
+path: data/547
+
+train: train
+val: test
+test: test
